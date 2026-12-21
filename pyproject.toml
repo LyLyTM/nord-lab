@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nord-lab"
+version = "0.1.0"
+description = "Exact finite-population analogue of Neyman-orthogonal kernel tests for equality of regression functions (NORD)"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["nord_lab"]
